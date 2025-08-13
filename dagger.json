@@ -1,0 +1,9 @@
+{
+  "$schema": "https://github.com/dagger/dagger/raw/refs/heads/main/docs/static/reference/dagger.schema.json",
+  "name": "my-project-dev",
+  "engineVersion": "v0.18.15-250813115555-11d52c2b8d11",
+  "sdk": {
+    "source": "go"
+  },
+  "source": ".dagger"
+}
